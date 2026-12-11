@@ -6,6 +6,7 @@ SEFAZ (Secretaria de Estado de Fazenda de Mato Grosso / Governo Estadual) - http
 CNPJ (Governo Federal) - #https://arquivos.receitafederal.gov.br/dados/cnpj/# https://arquivos.receitafederal.gov.br/index.php/s/gn672Ad4CF8N6TK?dir=/Dados/Cadastros
 REDESIM (Governo Federal) - paste0("https://estatistica.redesim.gov.br/","tempos-abertura-redesim/exportar/solicitacoes?mes=", meses[i], "&ano=", anos[i])
 IPEA (https://www.ipeadata.gov.br/api/)
+Banco de Nomes Geográficos do Brasil - (https://servicodados.ibge.gov.br/api/v1/bngb/#api-_)
 
 Palavras Utéis (Microdados | Transparência | API)
 
